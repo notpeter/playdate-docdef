@@ -1405,7 +1405,7 @@ function playdate.frameTimer.new(duration, startValue, endValue, easingFunction)
 ---@param delay integer
 ---@param callback function
 ---@param ... any
----@return nil
+---@return _FrameTimer
 function playdate.frameTimer.performAfterDelay(delay, callback, ...) end
 
 ---@return nil
@@ -5332,7 +5332,7 @@ function playdate.timer.new(duration, startValue, endValue, easingFunction) end
 ---@param delay integer
 ---@param callback function
 ---@param ... any
----@return nil
+---@return _Timer
 function playdate.timer.performAfterDelay(delay, callback, ...) end
 
 ---@return nil
