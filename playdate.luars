@@ -215,7 +215,7 @@ global playdate.frameTimer;
 fun playdate.frameTimer.allTimers(): _FrameTimer[];
 fun playdate.frameTimer.new(duration: integer, callback: function, ...: any): _FrameTimer;
 fun playdate.frameTimer.new(duration: integer, startValue?: number, endValue?: number, easingFunction?: function): _FrameTimer;
-fun playdate.frameTimer.performAfterDelay(delay: integer, callback: function, ...: any): nil;
+fun playdate.frameTimer.performAfterDelay(delay: integer, callback: function, ...: any): _FrameTimer;
 fun playdate.frameTimer.updateTimers(): nil;
 local _FrameTimer: playdate.frameTimer = {
     active: boolean,
@@ -1424,7 +1424,7 @@ fun playdate.timer.keyRepeatTimer(callback: function, ...: any): _Timer;
 fun playdate.timer.keyRepeatTimerWithDelay(delayAfterInitialFiring: integer, delayAfterSecondFiring: integer, callback: function, ...: any): _Timer;
 fun playdate.timer.new(duration: integer, callback: function, ...: any): _Timer;
 fun playdate.timer.new(duration: integer, startValue?: number, endValue?: number, easingFunction?: function): _Timer;
-fun playdate.timer.performAfterDelay(delay: integer, callback: function, ...: any): nil;
+fun playdate.timer.performAfterDelay(delay: integer, callback: function, ...: any): _Timer;
 fun playdate.timer.updateTimers(): nil;
 local _Timer: playdate.timer = {
     active: boolean,
